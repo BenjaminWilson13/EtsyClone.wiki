@@ -1,7 +1,7 @@
 # Database Schema and Backend Routes
 
 ## Database Schema
-
+* Database Schema Link - https://dbdiagram.io/d/64878747722eb77494d66cb1
 ![Database Schema](https://media.discordapp.net/attachments/196747874552381440/1117924523220684800/image.png?width=1208&height=816)
 
 
