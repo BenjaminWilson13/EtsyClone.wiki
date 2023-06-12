@@ -2,7 +2,7 @@
 
 ## Database Schema
 
-![Database Schema](https://discord.com/channels/@me/196747874552381440/1117924523501682788)
+![Database Schema](https://media.discordapp.net/attachments/196747874552381440/1117924523220684800/image.png?width=1208&height=816)
 
 
 ## Backend Routes
@@ -27,48 +27,34 @@
 `DELETE /api/auth/`
 * Logs out a user
 
-### Systems
-`GET /api/systems/`
-* Returns the information for all systems
+### Products
+`GET /api/products/`
+* Returns the information for all Products
 
-`POST /api/systems/`
-* Creates a new system
+`POST /api/products/`
+* Creates a new products
 
-`GET /api/systems/:id`
-* Returns the information for one system
+`GET /api/products/:id`
+* Returns the information for one products
 
-`DELETE /api/systems/:id`
-* Deletes a system
+`DELETE /api/products/:id`
+* Deletes a products
 
-### Characters
-`GET /api/characters/`
-* Returns the information for all characters
+### Shopping Cart
+`GET /api/shopping-cart/`
+* Returns the information for all shopping-cart
 
-`POST /api/characters/`
-* Creates a new character
+`POST /api/shopping-cart/`
+* Creates a new shopping-cart
 
-`GET /api/characters/:id`
-* Returns the information for one character
+`GET /api/shopping-cart/:id`
+* Returns the information for one shopping-cart
 
-`PUT /api/characters/:id`
-* Edits the information for one character
+`PUT /api/shopping-cart/:id`
+* Edits the information for one shopping-cart
 
-`DELETE /api/characters/:id`
-* Deletes a character
+`DELETE /api/shopping-cart/:id`
+* Deletes a shopping-cart
 
-`POST /api/characters/:id/comments/`
-* Creates a new comment for a specific character
-
-### Comments
-`PUT /api/comments/:id`
-* Edits a comment
-
-`DELETE /api/comments/:id`
-* Deletes a comment
-
-### Images
-`POST /api/images/`
-* Creates a new image
-
-`DELETE /api/images/:id`
-* Deletes an image
+`POST /api/characters/:id/shopping-cart/`
+* Creates a new comment for a specific shopping-cart
