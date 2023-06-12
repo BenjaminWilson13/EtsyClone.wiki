@@ -26,7 +26,7 @@ Customey, an ecommerce app, is a website where users are able post their custom 
 
 ## 6. Production README
 * This app is a clone of the website Etsy
-* Start the development environment by first running `pipenv install -r requirements.txt'. CD into the react-app directory and run `npm install` then `npm start`. Start a new terminal at the root of the application and enter the command `pipenv run flask run`
+* Start the development environment by first running `pipenv install -r requirements.txt`. CD into the react-app directory and run `npm install` then `npm start`. Start a new terminal at the root of the application and enter the command `pipenv run flask run`
 * Technologies used - React, Flask, Python, JavaScript, Redux, Flask-Form, HTML5, CSS3
 
 * Link to live site - 
