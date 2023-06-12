@@ -32,29 +32,30 @@
 * Returns the information for all Products
 
 `POST /api/products/`
-* Creates a new products
+* Creates a new product
 
 `GET /api/products/:id`
-* Returns the information for one products
+* Returns the information for one product
 
 `DELETE /api/products/:id`
-* Deletes a products
+* Deletes a product
 
 ### Shopping Cart
 `GET /api/shopping-cart/`
 * Returns the information for all shopping-cart
 
 `POST /api/shopping-cart/`
-* Creates a new shopping-cart
+* Purchases items in the shopping cart and clears the shopping cart
 
 `GET /api/shopping-cart/:id`
 * Returns the information for one shopping-cart
 
 `PUT /api/shopping-cart/:id`
-* Edits the information for one shopping-cart
+* Adds an item to a card
 
 `DELETE /api/shopping-cart/:id`
 * Deletes a shopping-cart
 
-`POST /api/characters/:id/shopping-cart/`
-* Creates a new comment for a specific shopping-cart
+`DELETE /api/shopping-cart/:id/products/:productId`
+* Deletes an item from a shopping cart
+
