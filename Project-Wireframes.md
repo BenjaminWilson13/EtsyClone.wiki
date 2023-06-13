@@ -6,3 +6,9 @@
 
 # Shopping Cart
 ![Shopping Cart](https://media.discordapp.net/attachments/196747874552381440/1118204678807769118/Shopping_Cart.png?width=922&height=816)
+
+# Sign in Modal 
+![Sign In](https://media.discordapp.net/attachments/196747874552381440/1118273497022615562/Sign_In.png?width=684&height=816)
+
+# Sign up Modal
+![Sign Up](https://media.discordapp.net/attachments/196747874552381440/1118273498255741008/Sign_Up.png?width=683&height=816)
