@@ -28,14 +28,9 @@ Customey, an ecommerce app, is a website where users are able post their custom 
 * When a logged in user creates a product, they can add it to a category. 
 * Categories make finding products easier for users looking for specific products. 
 
-## 7. Production README
-* This app is a clone of the website Etsy
-* Start the development environment by first running `pipenv install -r requirements.txt`. CD into the react-app directory and run `npm install` then `npm start`. Start a new terminal at the root of the application and enter the command `pipenv run flask run`
-* Technologies used - React, Flask, Python, JavaScript, Redux, Flask-Form, HTML5, CSS3
-
 * Link to live site - 
 * Link to Wiki docs - https://github.com/BenjaminWilson13/EtsyClone/wiki
 
-## 8. Bonus Features
+## 7. Bonus Features
 Categories: Users will be able find products based on what category the product falls under. 
 Favorites: Users will be able to create and maintain a list of favorite items on their account. 
