@@ -24,7 +24,11 @@ Customey, an ecommerce app, is a website where users are able post their custom 
 * Logged out users will not be able to comment or rate, but will be able to see the comments that have been left. 
 * Logged in users can delete their comments and ratings. 
 
-## 6. Production README
+## 6. Categories
+* When a logged in user creates a product, they can add it to a category. 
+* Categories make finding products easier for users looking for specific products. 
+
+## 7. Production README
 * This app is a clone of the website Etsy
 * Start the development environment by first running `pipenv install -r requirements.txt`. CD into the react-app directory and run `npm install` then `npm start`. Start a new terminal at the root of the application and enter the command `pipenv run flask run`
 * Technologies used - React, Flask, Python, JavaScript, Redux, Flask-Form, HTML5, CSS3
@@ -32,6 +36,6 @@ Customey, an ecommerce app, is a website where users are able post their custom 
 * Link to live site - 
 * Link to Wiki docs - https://github.com/BenjaminWilson13/EtsyClone/wiki
 
-## 7. Bonus Features
+## 8. Bonus Features
 Categories: Users will be able find products based on what category the product falls under. 
 Favorites: Users will be able to create and maintain a list of favorite items on their account. 
